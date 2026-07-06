@@ -5,6 +5,12 @@ on:
       - opened
       - edited
   workflow_dispatch:    
+  push:
+    branches:
+      - 'dev*'
+      - 'dev/*'
+    paths-ignore:
+      - '.github/*'
 jobs:
   deploy:
     runs-on: ubuntu-latest
